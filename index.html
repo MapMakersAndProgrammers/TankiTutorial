@@ -44,6 +44,12 @@
 
     <!-- swf2es -->
     <swf2es-player id="player"></swf2es-player>
+    <script>
+        // Provide missing functions with some bs hardcoded values,
+        // lang could be hooked up to the url to check for `?lang=`
+        function getNavigator() { return ["Chrome", "100.0.0.0"] }
+        function getLang() { return "EN" }
+    </script>
     <script type="module">
     import { configure } from "https://unpkg.com/swf2es@0.1";
     import { WebGLContext3D } from "https://unpkg.com/@swf2es/context3d@0.1/dist/webgl/index.js";
